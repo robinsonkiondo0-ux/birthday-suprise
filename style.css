@@ -64,3 +64,64 @@ button:hover {
     color: #ffccff;
     font-size: 22px;
 }
+/* Floating Balloons */
+
+.balloon {
+    position: fixed;
+    bottom: -150px;
+    width: 50px;
+    height: 65px;
+    border-radius: 50%;
+    animation: floatUp 8s linear infinite;
+    z-index: -1;
+    opacity: 0.85;
+}
+
+.balloon::after {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 60px;
+    background: white;
+    top: 65px;
+    left: 50%;
+}
+
+.balloon:nth-child(1) {
+    left: 10%;
+    background: #ff4d6d;
+    animation-duration: 7s;
+}
+
+.balloon:nth-child(2) {
+    left: 30%;
+    background: #ffd166;
+    animation-duration: 9s;
+}
+
+.balloon:nth-child(3) {
+    left: 50%;
+    background: #06d6a0;
+    animation-duration: 6s;
+}
+
+.balloon:nth-child(4) {
+    left: 70%;
+    background: #4cc9f0;
+    animation-duration: 8s;
+}
+
+.balloon:nth-child(5) {
+    left: 90%;
+    background: #c77dff;
+    animation-duration: 10s;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+    }
+    100% {
+        transform: translateY(-120vh) rotate(20deg);
+    }
+}
