@@ -1,13 +1,15 @@
 function showMessage() {
-    function showMessage() {
     launchConfetti();
+
     document.getElementById("surprise").innerHTML =
         "🎉 Happy Birthday, my dear friend! ❤️<br><br>" +
         "May your life be filled with happiness, success, " +
         "love and beautiful memories. Keep shining! ✨🎂";
-    const musi = document.getElementById("birthdayMusic");
+
+    const music = document.getElementById("birthdayMusic");
     music.play();
 }
+
 function toggleMusic() {
     const music = document.getElementById("birthdayMusic");
     const button = document.getElementById("musicBtn");
@@ -20,6 +22,7 @@ function toggleMusic() {
         button.innerHTML = "🎵 Play Birthday Music";
     }
 }
+
 function launchConfetti() {
     const colors = ["#ff4d6d", "#ffd60a", "#00bbf9", "#70e000", "#9d4edd"];
 
