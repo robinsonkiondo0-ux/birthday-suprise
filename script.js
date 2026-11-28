@@ -4,3 +4,15 @@ function showMessage() {
         "May your life be filled with happiness, success, " +
         "love and beautiful memories. Keep shining! ✨🎂";
 }
+function toggleMusic() {
+    const music = document.getElementById("birthdayMusic");
+    const button = document.getElementById("musicBtn");
+
+    if (music.paused) {
+        music.play();
+        button.innerHTML = "⏸ Pause Music";
+    } else {
+        music.pause();
+        button.innerHTML = "🎵 Play Birthday Music";
+    }
+}
