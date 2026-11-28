@@ -3,6 +3,8 @@ function showMessage() {
         "🎉 Happy Birthday, my dear friend! ❤️<br><br>" +
         "May your life be filled with happiness, success, " +
         "love and beautiful memories. Keep shining! ✨🎂";
+    const musi = document.getElementById("birthdayMusic");
+    music.play();
 }
 function toggleMusic() {
     const music = document.getElementById("birthdayMusic");
